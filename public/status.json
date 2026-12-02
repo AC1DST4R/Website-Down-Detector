@@ -1,6 +1,22 @@
 {
-  "updated": "2026-11-30T22:21:59Z",
+  "updated": "2026-12-02T08:27:06Z",
   "projects": [
+    {
+      "name": "BrilliantBlunder",
+      "repo": "https://github.com/AC1DST4R/BrilliantBlunder",
+      "url": "https://ac1dst4r.github.io/BrilliantBlunder/",
+      "repoStatus": "Up",
+      "websiteStatus": "Up",
+      "status": "Up"
+    },
+    {
+      "name": "muse",
+      "repo": "https://github.com/AC1DST4R/muse",
+      "url": "https://ac1dst4r.github.io/muse/",
+      "repoStatus": "Up",
+      "websiteStatus": "Up",
+      "status": "Up"
+    },
     {
       "name": "ballrun",
       "repo": "https://github.com/AC1DST4R/ballrun",
@@ -362,16 +378,16 @@
       "status": "Up"
     },
     {
-      "name": "CTGP-7",
-      "repo": "https://github.com/AC1DST4R/CTGP-7",
+      "name": "Dev-Notes",
+      "repo": "https://github.com/AC1DST4R/Dev-Notes",
       "url": "",
       "repoStatus": "Up",
       "websiteStatus": "Unknown",
       "status": "Up"
     },
     {
-      "name": "Dev-Notes",
-      "repo": "https://github.com/AC1DST4R/Dev-Notes",
+      "name": "CTGP-7",
+      "repo": "https://github.com/AC1DST4R/CTGP-7",
       "url": "",
       "repoStatus": "Up",
       "websiteStatus": "Unknown",
