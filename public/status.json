@@ -1,6 +1,14 @@
 {
-  "updated": "2026-12-09T17:53:16Z",
+  "updated": "2026-12-10T07:09:54Z",
   "projects": [
+    {
+      "name": "avengers-city-protocol",
+      "repo": "https://github.com/AC1DST4R/avengers-city-protocol",
+      "url": "",
+      "repoStatus": "Up",
+      "websiteStatus": "Unknown",
+      "status": "Up"
+    },
     {
       "name": "gtai",
       "repo": "https://github.com/AC1DST4R/gtai",
