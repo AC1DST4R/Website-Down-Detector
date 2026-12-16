@@ -1,17 +1,9 @@
 {
-  "updated": "2026-12-13T09:47:47Z",
+  "updated": "2026-12-16T05:57:33Z",
   "projects": [
     {
       "name": "duo",
       "repo": "https://github.com/AC1DST4R/duo",
-      "url": "",
-      "repoStatus": "Up",
-      "websiteStatus": "Unknown",
-      "status": "Up"
-    },
-    {
-      "name": "avengers-city-protocol",
-      "repo": "https://github.com/AC1DST4R/avengers-city-protocol",
       "url": "",
       "repoStatus": "Up",
       "websiteStatus": "Unknown",
@@ -282,16 +274,16 @@
       "status": "Up"
     },
     {
-      "name": "Readmephotos",
-      "repo": "https://github.com/AC1DST4R/Readmephotos",
+      "name": "PS3-Jailbreak-File-Guide",
+      "repo": "https://github.com/AC1DST4R/PS3-Jailbreak-File-Guide",
       "url": "",
       "repoStatus": "Up",
       "websiteStatus": "Unknown",
       "status": "Up"
     },
     {
-      "name": "PS3-Jailbreak-File-Guide",
-      "repo": "https://github.com/AC1DST4R/PS3-Jailbreak-File-Guide",
+      "name": "Readmephotos",
+      "repo": "https://github.com/AC1DST4R/Readmephotos",
       "url": "",
       "repoStatus": "Up",
       "websiteStatus": "Unknown",
