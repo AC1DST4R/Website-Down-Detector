@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T05:57:33Z",
+  "updated": "2026-12-19T23:26:21Z",
   "projects": [
     {
       "name": "duo",
@@ -38,8 +38,8 @@
       "repo": "https://github.com/AC1DST4R/ballrun",
       "url": "https://ac1dst4r.github.io/ballrun/",
       "repoStatus": "Up",
-      "websiteStatus": "Up",
-      "status": "Up"
+      "websiteStatus": "Down",
+      "status": "Down"
     },
     {
       "name": "Broom-The-Moon",
